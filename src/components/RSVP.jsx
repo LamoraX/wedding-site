@@ -140,7 +140,7 @@ export default function RSVP() {
             value={form.name}
             onChange={handleChange}
             className="w-full bg-transparent border-b border-ink/25 py-2 font-body text-ink focus:border-maroon transition-colors"
-            placeholder="John Doe"
+            placeholder="Stuti Dave"
           />
         </div>
 
