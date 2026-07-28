@@ -137,7 +137,6 @@ export default function RSVP() {
             id="name"
             name="name"
             required
-            autoFocus
             value={form.name}
             onChange={handleChange}
             className="w-full bg-transparent border-b border-ink/25 py-2 font-body text-ink focus:border-maroon transition-colors"
