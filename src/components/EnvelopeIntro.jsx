@@ -27,8 +27,13 @@ export default function EnvelopeIntro({ onOpen }) {
             transition={{ delay: 0.6, duration: 0.6 }}
           >
             <div className="w-full h-full flex flex-col items-center justify-end pb-5">
-              <p className="font-script text-maroon text-xl tracking-wideish">Dr. Aromal &amp; Dr. Parvathy</p>
-              <p className="font-body text-[11px] text-ink/60 tracking-widest2 uppercase mt-1">Request the honour</p>
+              <p className="font-script text-maroon text-lg sm:text-xl tracking-wideish text-center px-3 leading-tight">
+                Dr. Aromal &amp; Dr. Parvathy
+              </p>
+
+              <p className="font-body text-[10px] sm:text-[11px] text-ink/60 tracking-widest2 uppercase mt-1 text-center px-3">
+                Request the honour
+              </p>
             </div>
           </motion.div>
 
