@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
 
 const photos = [
-  "public/gallery/1.jpg",
-  "public/gallery/2.jpg",
-  "public/gallery/3.jpg",
-  "public/gallery/4.jpg",
-  "public/gallery/5.jpg",
-  "public/gallery/6.jpg",
+  "/gallery/1.jpg",
+  "/gallery/2.jpg",
+  "/gallery/3.jpg",
+  "/gallery/4.jpg",
+  "/gallery/5.jpg",
+  "/gallery/6.jpg",
 ];
 
 function PhotoTile({ src, index }) {

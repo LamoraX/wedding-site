@@ -26,7 +26,7 @@ export default function EnvelopeIntro({ onOpen }) {
             animate={opening ? { y: -6 } : { y: 0 }}
             transition={{ delay: 0.6, duration: 0.6 }}
           >
-            <div className="w-full h-full flex flex-col items-center justify-end pb-5">
+            <div className="w-full h-full flex flex-col items-center justify-end pb-5 px-4">
               <p className="font-script text-maroon text-lg sm:text-xl tracking-wideish text-center px-3 leading-tight">
                 Dr. Aromal &amp; Dr. Parvathy
               </p>
