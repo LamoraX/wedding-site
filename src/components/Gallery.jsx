@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 const photos = [
-  '${import.meta.env.BASE_URL}gallery/01.jpg`,
+  '${import.meta.env.BASE_URL}gallery/1.jpg`,
   "${import.meta.env.BASE_URL}gallery/2.jpg",
   "${import.meta.env.BASE_URL}public/gallery/3.jpg",
   '${import.meta.env.BASE_URL}public/gallery/4.jpg',
