@@ -22,9 +22,9 @@ export default function Hero() {
         transition={{ duration: 0.9, delay: 0.15 }}
         className="font-display text-ink text-5xl sm:text-7xl leading-[1.05] text-shadow-soft"
       >
-        Dr. Aromal S
+        Aromal
         <span className="block font-script text-gold text-3xl sm:text-4xl my-3 sm:my-4">&amp;</span>
-        Dr. A Parvathy Praveen
+        Parvathy
       </motion.h1>
 
       <motion.div

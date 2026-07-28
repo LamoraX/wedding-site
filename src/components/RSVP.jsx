@@ -109,7 +109,7 @@ export default function RSVP() {
         </p>
 
         <h2 className="font-display text-4xl sm:text-5xl text-ivory">
-          RSVP
+          RSVP for Reception
         </h2>
 
         <p className="font-body text-ivory/60 mt-4 text-sm">
