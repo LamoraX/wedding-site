@@ -67,7 +67,7 @@ export default function Events() {
               href={`https://www.google.com/maps/dir/?api=1&destination=${LAT},${LNG}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="underline decoration-goldlight underline-offset-4 hover:opacity-80 transition"
+              className="text-inherit"
             >
               Aromal&apos;s Residence
             </a>
