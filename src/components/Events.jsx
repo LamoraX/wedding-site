@@ -1,6 +1,9 @@
 import { motion } from 'framer-motion'
 import Ornament from './Ornament.jsx'
 
+const LAT = 9.0404430
+const LNG = 76.7031980
+
 function EventCard({ eyebrow, title, date, day, venue, note, dark }) {
   return (
     <motion.div
@@ -19,7 +22,9 @@ function EventCard({ eyebrow, title, date, day, venue, note, dark }) {
       <Ornament className="w-16 mx-auto my-5" color={dark ? '#E4C878' : '#C89B3C'} />
       <p className="font-display text-xl sm:text-2xl">{day}</p>
       <p className={`font-body text-sm mt-1 ${dark ? 'text-ivory/70' : 'text-ink/60'}`}>{date}</p>
-      <p className="font-body mt-6 text-base sm:text-lg">{venue}</p>
+      <div className="font-body mt-6 text-base sm:text-lg">
+        {venue}
+      </div>
       {note && (
   <div className={`font-body text-sm mt-3 space-y-3 ${dark ? 'text-ivory/60' : 'text-ink/55'}`}>
     {Array.isArray(note)
@@ -57,7 +62,16 @@ export default function Events() {
           title="Wedding Reception"
           day="Tuesday, 15 September 2026"
           date="3:30 PM – 9:00 PM"
-          venue="Aromal's Residence"
+          venue={
+            <a
+              href={`https://www.google.com/maps/dir/?api=1&destination=${LAT},${LNG}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-goldlight underline-offset-4 hover:opacity-80 transition"
+            >
+              Aromal&apos;s Residence
+            </a>
+          }
           note="It would be our pleasure to celebrate with you at the reception. We look forward to sharing this joyous evening with you."
         />
       </section>
