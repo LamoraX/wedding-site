@@ -15,7 +15,7 @@ export default function App() {
   useEffect(() => {
     audioRef.current = new Audio("/music/wedding-theme.mp3");
     audioRef.current.loop = true;
-    audioRef.current.volume = 0.35;
+    audioRef.current.volume = 0.20;
 
     return () => {
       audioRef.current?.pause();
