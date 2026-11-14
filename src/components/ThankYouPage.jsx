@@ -56,28 +56,28 @@ export default function ThankYouPage() {
         </p>
       </motion.div>
 
-      {/* Scrolling marquee */}
-      <div className="absolute bottom-20 left-0 w-full overflow-hidden border-y border-gold/20 bg-ivory/5 py-3">
+      {/* Scrolling marquee - top banner */}
+        <div className="absolute top-0 left-0 z-20 w-full overflow-hidden border-y border-gold/20 bg-ivory/10 py-3 backdrop-blur-sm">
         <motion.div
-          className="flex w-max whitespace-nowrap"
-          animate={{ x: ['0%', '-50%'] }}
-          transition={{
+            className="flex w-max whitespace-nowrap"
+            animate={{ x: ['0%', '-50%'] }}
+            transition={{
             duration: 32,
             ease: 'linear',
             repeat: Infinity
-          }}
+            }}
         >
-          {[0, 1].map((copy) => (
+            {[0, 1].map((copy) => (
             <span
-              key={copy}
-              aria-hidden={copy === 1}
-              className="font-body uppercase tracking-widest2 text-[10px] sm:text-xs text-goldlight px-4"
+                key={copy}
+                aria-hidden={copy === 1}
+                className="font-body uppercase tracking-widest2 text-[10px] sm:text-xs text-goldlight px-4"
             >
-              {message}&nbsp;&nbsp;&nbsp;&nbsp;
+                {message}&nbsp;&nbsp;&nbsp;&nbsp;
             </span>
-          ))}
+            ))}
         </motion.div>
-      </div>
+        </div>
 
       {/* Scroll indicator */}
       <a
