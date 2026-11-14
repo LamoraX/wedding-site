@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import EnvelopeIntro from "./components/EnvelopeIntro.jsx";
+import ThankYouPage from "./components/ThankYouPage.jsx";
 import Hero from "./components/Hero.jsx";
 import Events from "./components/Events.jsx";
 import Gallery from "./components/Gallery.jsx";
@@ -47,6 +48,8 @@ return (
     {opened && (
       <>
         <main className="font-body">
+          {/* PAGE 1: Thank-you page */}
+          <ThankYouPage />
           <Hero />
           <div className="kasavu-rule" />
           <Events />
